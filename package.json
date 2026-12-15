@@ -2,7 +2,7 @@
   "name": "swc-remove-matched-charset-plugin",
   "version": "1.0.2",
   "description": "",
-  "author": "idler.zhu<zqc.sunny@gmail.com>",
+  "author": "idler.zhu",
   "license": "MIT",
   "keywords": [
     "swc-plugin"
